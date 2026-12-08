@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UI Layout Studio</title><link rel="stylesheet" href="/styles.css"></head>
+<body><div id="app">
+<header class="toolbar"><div class="brand"><span class="mark">▦</span><strong>UI Layout Studio</strong><small>0.1.0</small></div><div class="toolbar-right"><label class="button">Import JSON<input hidden id="importFile" type="file" accept=".json,application/json"></label><button id="undoButton" title="Undo (Ctrl/Cmd+Z)">↶ Undo</button><button id="redoButton" title="Redo (Ctrl/Cmd+Shift+Z)">↷ Redo</button><button id="resetButton">Reset example</button><button id="exportSvg">SVG</button><button id="exportJson">JSON</button><button id="exportDiff">AI Changes</button></div></header>
+<div class="subbar"><div><strong id="projectName">MediaStudio</strong><span class="muted"> / </span><span id="pageName">Download Video</span></div><div class="subright"><label><input id="snap" type="checkbox" checked> Grid snap</label><select id="zoom"><option value="fit">Fit viewport</option><option value="0.25">25%</option><option value="0.5">50%</option><option value="0.75">75%</option><option value="1">100%</option></select></div></div>
+<div class="workspace"><aside class="sidepanel"><div class="panel-title">LAYERS <span id="layerCount"></span></div><input id="layerFilter" placeholder="Filter layers…" aria-label="Filter layers"><div class="layerlist" id="layers"></div></aside>
+<main class="editor"><div class="canvas-shell" id="canvasShell"><div id="canvasStage"><svg id="canvas" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editable UI layout" tabindex="0"></svg></div></div><div class="hint">Click to select · Drag to move · Arrow keys nudge · Shift + arrows move 10px</div></main>
+<aside class="properties"><div class="panel-title">PROPERTIES</div><div id="props"><p class="muted">Select a layer to edit its properties.</p></div></aside></div>
+<div class="statusbar"><span id="status">Ready</span><span>UI Layout Specification · SVG · FigCraft bridge</span></div>
+</div><script src="/app.js" defer></script></body></html>
