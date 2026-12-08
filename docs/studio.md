@@ -68,3 +68,19 @@ Keep FastAPI running alongside it.
 
 References: [GrapesJS](https://grapesjs.com/docs/), [ProseMirror](https://prosemirror.net/docs/),
 [Nuxt UI](https://ui.nuxt.com/), [FastAPI](https://fastapi.tiangolo.com/).
+
+## Layout groups
+
+The built-in MediaStudio example opens with Sidebar, Back button, Page header,
+Source card and Right column groups. The right column contains nested Settings
+and Download groups. Groups are real absolute-positioned parent components:
+moving a group moves all descendants. Existing flow-layout containers already
+move their children together.
+
+Ctrl/Cmd-click adjacent absolute-positioned sibling layers, then choose Group
+in the Layers panel. Select a group and choose Ungroup to restore its children
+at their current canvas coordinates. Adjacent selection preserves stacking order.
+Use the top-bar **Show hierarchy boxes** checkbox to see dashed container
+outlines; the outlines are editor-only and hidden in Preview and exports.
+Native project files preserve the hierarchy. Legacy JSON and SVG flatten group
+offsets to their original coordinate format (group metadata is not retained).

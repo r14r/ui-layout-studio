@@ -22,6 +22,12 @@ with sync_playwright() as p:
         frame = page.frame_locator('.gjs-frame')
         target = frame.locator('[data-uils-id="nav-text-0"]')
         expect(target).to_have_text('Startseite')
+        group = frame.locator('[data-uils-group]').first
+        expect(group).to_be_attached()
+        page.get_by_label('Show hierarchy boxes').check()
+        expect(group).to_have_css('outline-style', 'dashed')
+        page.get_by_label('Show hierarchy boxes').uncheck()
+        expect(group).not_to_have_css('outline-style', 'dashed')
         page.get_by_role('button', name='Blocks', exact=True).click()
         expect(page.get_by_text('Rich text', exact=True)).to_be_visible()
         page.get_by_role('button', name='Layers', exact=True).click()
