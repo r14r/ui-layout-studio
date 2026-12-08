@@ -1,0 +1,57 @@
+name: Generate native FigCraft example
+
+on:
+  push:
+    branches:
+      - feat/initial-ui-layout-studio
+    paths:
+      - examples/mediastudio/mediastudio-download.svg
+      - .github/workflows/figcraft-example.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify official FigCraft CLI 0.20.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 -o /tmp/figcraft.tar.gz \
+            https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.tar.gz
+          echo "f94ac94d4415ed53d8807207d9cc4506162fec7dd57809c4a19904457f2af826  /tmp/figcraft.tar.gz" | sha256sum -c
+          mkdir -p /tmp/figcraft
+          tar -xzf /tmp/figcraft.tar.gz -C /tmp/figcraft
+          find /tmp/figcraft -name figcraft-cli -type f -print
+      - name: Convert SVG to native FigCraft
+        shell: bash
+        run: |
+          set -euo pipefail
+          CLI="$(find /tmp/figcraft -name figcraft-cli -type f | head -n 1)"
+          test -n "$CLI"
+          chmod +x "$CLI"
+          "$CLI" convert examples/mediastudio/mediastudio-download.svg examples/mediastudio/mediastudio-download.figcraft
+          "$CLI" info examples/mediastudio/mediastudio-download.figcraft --json
+          test -s examples/mediastudio/mediastudio-download.figcraft
+      - name: Publish native FigCraft file as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: mediastudio-download-figcraft
+          path: examples/mediastudio/mediastudio-download.figcraft
+          if-no-files-found: error
+      - name: Commit generated native design to feature branch
+        if: github.ref == 'refs/heads/feat/initial-ui-layout-studio'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add examples/mediastudio/mediastudio-download.figcraft
+          git diff --cached --quiet && exit 0
+          git commit -m "build: add validated native FigCraft MediaStudio design"
+          git push
