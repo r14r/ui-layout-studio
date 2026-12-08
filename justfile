@@ -46,7 +46,25 @@ clean:
 
 # UI Layout Studio development server
 studio:
-    python3 backend/server.py --host 127.0.0.1 --port 8765
+    @.venv/bin/python -m uvicorn backend.api:app --host 127.0.0.1 --port 8766 & pid=$!; trap 'kill "$pid" 2>/dev/null || true' EXIT; cd frontend && npm run dev -- --host 127.0.0.1 --port 8765
 
 studio-test:
-    python3 -m pytest -q tests
+    .venv/bin/python -m pytest -q tests
+    cd frontend && npm test
+
+studio-install:
+    python3 -m venv .venv
+    .venv/bin/pip install -r backend/requirements.txt
+    cd frontend && npm ci
+
+studio-api:
+    .venv/bin/python -m uvicorn backend.api:app --host 127.0.0.1 --port 8766
+
+studio-web:
+    cd frontend && npm run dev -- --host 127.0.0.1 --port 8765
+
+studio-build:
+    cd frontend && npm run build
+
+studio-legacy:
+    python3 backend/server.py --host 127.0.0.1 --port 8765
