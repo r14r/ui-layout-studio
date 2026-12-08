@@ -43,3 +43,10 @@ serve: run
 
 clean:
     cd docs && bundle exec jekyll clean
+
+# UI Layout Studio development server
+studio:
+    python3 backend/server.py --host 127.0.0.1 --port 8765
+
+studio-test:
+    python3 -m pytest -q tests
