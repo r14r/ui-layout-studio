@@ -1,59 +1,45 @@
-# GitHub Pages Template
+# UI Layout Studio
 
-Reusable Jekyll documentation website built with Minimal Mistakes. This repository is designed to be used as a **GitHub repository template**, with all documentation-site sources isolated in `docs/` and the repository root available for the actual application.
+An initial working UI editor for imported interface reconstructions. The first example recreates the supplied **MediaStudio → Download Video** screenshot as 85 separate editable SVG shapes and text layers.
 
-## Structure
+## Run (standard Python 3, no dependencies)
 
-```text
-.
-├── .github/workflows/pages.yml  # build/deploy docs site
-├── docs/
-│   ├── _config.yml
-│   ├── _data/navigation.yml
-│   ├── _includes/
-│   ├── assets/
-│   ├── Gemfile
-│   ├── Gemfile.lock
-│   ├── index.md
-│   ├── installation.md
-│   └── configuration.md
-├── .gitignore
-├── README.md
-├── VERSION
-├── update-cli.yaml
-└── justfile
+```bash
+python3 backend/server.py --host 127.0.0.1 --port 8765
+# Open http://127.0.0.1:8765
 ```
 
-Keep your project's application files and directories at the root (e.g. `src/`, `tests/`, `package.json`). The documentation site lives exclusively under `docs/`.
+Or use `just studio` from the repository after installing the changes. Select layers in the left panel, drag elements on the canvas, change properties on the right, undo/redo and export JSON, SVG or AI Changes JSON. Import a previously exported UILS JSON to keep editing.
 
-## Create a repository from this template
+## Example files
 
-1. Enable **Template repository** in this repository's GitHub **Settings → General**, if it is not already enabled.
-2. Click **Use this template → Create a new repository**.
-3. Update `docs/_config.yml` with the new site's `title`, `url`, `baseurl`, `project` and `author` values.
-4. Edit `docs/_data/navigation.yml` and the Markdown pages in `docs/`.
-5. In the new repository's **Settings → Pages**, set **Source: GitHub Actions**.
+- `examples/mediastudio/mediastudio-download.svg`: vector reconstruction with editable groups, native text and shapes, no embedded screenshot.
+- `examples/mediastudio/mediastudio-download.uils.json`: structured UILS layout for the browser editor.
+- `examples/mediastudio/mediastudio-download.figcraft`: **generated with FigCraft CLI only** when installed (not checked in until validated).
 
-For a project named `OWNER/PROJECT`, normally use `url: "https://OWNER.github.io"` and `baseurl: "/PROJECT"`. The `docs/` path does **not** appear in `baseurl`.
+The screenshot is an image, not a DOM dump: event handlers, source paths and original responsive rules cannot be inferred. The vector recreation preserves the main interface visually but simplifies some icons. AI/DOM importers, source mapping, FastAPI APIs and Nuxt UI migration are planned work; this MVP deliberately has no stub integrations that pretend to work.
 
-## Local documentation development
+## Convert the SVG into a genuine FigCraft file
 
-Requires Ruby, Bundler and just.
+FigCraft's official CLI documents the conversion command:
 
-```sh
-just bootstrap
-just setup
-just test
-just build
-just run
+```bash
+figcraft-cli convert examples/mediastudio/mediastudio-download.svg examples/mediastudio/mediastudio-download.figcraft
+figcraft-cli info examples/mediastudio/mediastudio-download.figcraft
 ```
 
-Alternatively: `cd docs && bundle exec jekyll serve`.
+or use the safe bridge:
 
-The generated site is under `docs/_site/` (ignored by Git). GitHub Actions uses `docs/Gemfile.lock` and publishes the build artifact from `docs/_site/`, not via GitHub's legacy branch-based Jekyll builder.
+```bash
+python3 figcraft_bridge.py examples/mediastudio/mediastudio-download.svg examples/mediastudio/mediastudio-download.figcraft
+```
 
-Published template demo: https://r14r.github.io/github-pages-template/
+The original SVG may be opened directly in FigCraft, which imports groups, shapes, text and paths as editable layers. A `.figcraft` is a native document and **must not** be created by renaming an SVG or using an undocumented imitation. Conversion requires a locally installed FigCraft CLI. Source: https://github.com/storytold/figcraft/blob/main/docs/cli.md
 
-## Root tooling
+## Tests
 
-`justfile` is a root-level entry point for documentation commands. `update-cli.yaml` provides Update CLI tasks and `VERSION` is the current template version. Replace or extend these files when customizing the generated project.
+```bash
+python3 -m pytest -q tests
+```
+
+The application uses a minimal Python HTTP server plus vanilla frontend for a dependency-free first iteration; a Nuxt 4 + Nuxt UI frontend and FastAPI backend are natural next steps. The existing Jekyll docs site under `docs/` should remain in the repository.

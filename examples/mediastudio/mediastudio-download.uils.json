@@ -1,0 +1,871 @@
+{
+  "schema_version": "0.1.0",
+  "project": "MediaStudio",
+  "page": "youtube-download",
+  "viewport": {
+    "width": 2048,
+    "height": 1012
+  },
+  "elements": [
+    {
+      "id": "background",
+      "type": "rect",
+      "x": 0,
+      "y": 0,
+      "width": 2048,
+      "height": 1012,
+      "fill": "#fff",
+      "stroke": "none",
+      "radius": 0,
+      "stroke_width": 0
+    },
+    {
+      "id": "sidebar",
+      "type": "rect",
+      "x": 4,
+      "y": 17,
+      "width": 465,
+      "height": 992,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 12,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "nav-text-0",
+      "type": "text",
+      "text": "Startseite",
+      "x": 63,
+      "y": 61,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-0",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 61,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-1",
+      "type": "text",
+      "text": "Werkzeuge",
+      "x": 63,
+      "y": 107,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-1",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 107,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-2",
+      "type": "text",
+      "text": "Alle Werkzeuge",
+      "x": 90,
+      "y": 154,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-2",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 154,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-3",
+      "type": "text",
+      "text": "YouTube",
+      "x": 90,
+      "y": 201,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-3",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 201,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-4",
+      "type": "text",
+      "text": "Download Video",
+      "x": 117,
+      "y": 247,
+      "font_size": 19,
+      "fill": "#245aab",
+      "font_weight": 700
+    },
+    {
+      "id": "nav-icon-4",
+      "type": "text",
+      "text": "▹",
+      "x": 82,
+      "y": 247,
+      "font_size": 16,
+      "fill": "#245aab",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-5",
+      "type": "text",
+      "text": "Download Channel",
+      "x": 117,
+      "y": 293,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-5",
+      "type": "text",
+      "text": "▹",
+      "x": 82,
+      "y": 293,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-6",
+      "type": "text",
+      "text": "Download Playlist",
+      "x": 117,
+      "y": 339,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-6",
+      "type": "text",
+      "text": "▹",
+      "x": 82,
+      "y": 339,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-7",
+      "type": "text",
+      "text": "Schnitt & Montage",
+      "x": 90,
+      "y": 386,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-7",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 386,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-8",
+      "type": "text",
+      "text": "Video",
+      "x": 90,
+      "y": 433,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-8",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 433,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-9",
+      "type": "text",
+      "text": "Audio",
+      "x": 90,
+      "y": 481,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-9",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 481,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-10",
+      "type": "text",
+      "text": "Text / Untertitel",
+      "x": 90,
+      "y": 527,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-10",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 527,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-11",
+      "type": "text",
+      "text": "Analyse",
+      "x": 90,
+      "y": 574,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-11",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 574,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-12",
+      "type": "text",
+      "text": "Bibliothek",
+      "x": 63,
+      "y": 622,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-12",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 622,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-13",
+      "type": "text",
+      "text": "Übersicht",
+      "x": 90,
+      "y": 669,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-13",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 669,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-14",
+      "type": "text",
+      "text": "Videos",
+      "x": 90,
+      "y": 716,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-14",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 716,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-15",
+      "type": "text",
+      "text": "Musik",
+      "x": 90,
+      "y": 763,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-15",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 763,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-16",
+      "type": "text",
+      "text": "YouTube",
+      "x": 90,
+      "y": 809,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-16",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 809,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-17",
+      "type": "text",
+      "text": "Results",
+      "x": 90,
+      "y": 856,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-17",
+      "type": "text",
+      "text": "▹",
+      "x": 56,
+      "y": 856,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-18",
+      "type": "text",
+      "text": "Projekte",
+      "x": 63,
+      "y": 904,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-18",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 904,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-19",
+      "type": "text",
+      "text": "Admin",
+      "x": 63,
+      "y": 952,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-19",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 952,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-text-20",
+      "type": "text",
+      "text": "Konfiguration",
+      "x": 63,
+      "y": 997,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "nav-icon-20",
+      "type": "text",
+      "text": "▣",
+      "x": 27,
+      "y": 997,
+      "font_size": 16,
+      "fill": "#374151",
+      "font_weight": 400
+    },
+    {
+      "id": "back-button",
+      "type": "rect",
+      "x": 482,
+      "y": 17,
+      "width": 316,
+      "height": 41,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 10,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "back-label",
+      "type": "text",
+      "text": "← Zurück zu allen Werkzeugen",
+      "x": 501,
+      "y": 44,
+      "font_size": 19,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "page-header",
+      "type": "rect",
+      "x": 482,
+      "y": 82,
+      "width": 1535,
+      "height": 249,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 16,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "text": "M E D I A S T U D I O / W E R K Z E U G",
+      "x": 518,
+      "y": 145,
+      "font_size": 15,
+      "fill": "#245aab",
+      "font_weight": 700
+    },
+    {
+      "id": "page-title",
+      "type": "text",
+      "text": "Download Video",
+      "x": 518,
+      "y": 206,
+      "font_size": 43,
+      "fill": "#202124",
+      "font_weight": 700
+    },
+    {
+      "id": "page-description-1",
+      "type": "text",
+      "text": "Videos per Titel oder Text suchen, mehrere auswählen und Video, Audio und Untertitel",
+      "x": 518,
+      "y": 257,
+      "font_size": 21,
+      "fill": "#63666c",
+      "font_weight": 400
+    },
+    {
+      "id": "page-description-2",
+      "type": "text",
+      "text": "herunterladen.",
+      "x": 518,
+      "y": 289,
+      "font_size": 21,
+      "fill": "#63666c",
+      "font_weight": 400
+    },
+    {
+      "id": "source-card",
+      "type": "rect",
+      "x": 482,
+      "y": 355,
+      "width": 1036,
+      "height": 410,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 17,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "source-heading",
+      "type": "text",
+      "text": "YouTube-Quelle",
+      "x": 513,
+      "y": 410,
+      "font_size": 26,
+      "fill": "#202124",
+      "font_weight": 700
+    },
+    {
+      "id": "source-label",
+      "type": "text",
+      "text": "Video-IDs oder URLs (eine pro Zeile)",
+      "x": 513,
+      "y": 454,
+      "font_size": 18,
+      "fill": "#202124",
+      "font_weight": 600
+    },
+    {
+      "id": "source-textarea",
+      "type": "rect",
+      "x": 513,
+      "y": 467,
+      "width": 865,
+      "height": 223,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 11,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "source-placeholder",
+      "type": "text",
+      "text": "Video-ID oder https://www.youtube.com/watch?v=…",
+      "x": 529,
+      "y": 502,
+      "font_size": 19,
+      "fill": "#777",
+      "font_weight": 400
+    },
+    {
+      "id": "search-button",
+      "type": "rect",
+      "x": 1390,
+      "y": 471,
+      "width": 99,
+      "height": 44,
+      "fill": "#fff",
+      "stroke": "#e4e6ea",
+      "radius": 9,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "search-label",
+      "type": "text",
+      "text": "Suchen",
+      "x": 1407,
+      "y": 500,
+      "font_size": 18,
+      "fill": "#999",
+      "font_weight": 400
+    },
+    {
+      "id": "source-help",
+      "type": "text",
+      "text": "Nur Inhalte herunterladen, für die du die erforderlichen Rechte hast. Ergebnisse: Bibliothek / YouTube.",
+      "x": 513,
+      "y": 711,
+      "font_size": 15,
+      "fill": "#6b6c71",
+      "font_weight": 400
+    },
+    {
+      "id": "right-container",
+      "type": "rect",
+      "x": 1541,
+      "y": 355,
+      "width": 476,
+      "height": 606,
+      "fill": "#fff",
+      "stroke": "#d2d6dc",
+      "radius": 17,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "settings-card",
+      "type": "rect",
+      "x": 1565,
+      "y": 381,
+      "width": 428,
+      "height": 284,
+      "fill": "#fff",
+      "stroke": "#2863b2",
+      "radius": 15,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "settings-badge",
+      "type": "rect",
+      "x": 1584,
+      "y": 398,
+      "width": 39,
+      "height": 40,
+      "fill": "#2863b2",
+      "stroke": "#2863b2",
+      "radius": 21,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "settings-number",
+      "type": "text",
+      "text": "01",
+      "x": 1592,
+      "y": 424,
+      "font_size": 17,
+      "fill": "#fff",
+      "font_weight": 700
+    },
+    {
+      "id": "settings-title",
+      "type": "text",
+      "text": "Einstellungen",
+      "x": 1638,
+      "y": 425,
+      "font_size": 19,
+      "fill": "#202124",
+      "font_weight": 700
+    },
+    {
+      "id": "settings-divider",
+      "type": "line",
+      "x": 1565,
+      "y": 454,
+      "width": 428,
+      "stroke": "#e2e5e9"
+    },
+    {
+      "id": "checkbox-0",
+      "type": "rect",
+      "x": 1595,
+      "y": 478,
+      "width": 18,
+      "height": 18,
+      "fill": "#2863b2",
+      "stroke": "#2863b2",
+      "radius": 3,
+      "stroke_width": 1
+    },
+    {
+      "id": "checkbox-check",
+      "type": "text",
+      "text": "✓",
+      "x": 1598,
+      "y": 492,
+      "font_size": 15,
+      "fill": "#fff",
+      "font_weight": 700
+    },
+    {
+      "id": "checkbox-label-0",
+      "type": "text",
+      "text": "Video herunterladen (MP4)",
+      "x": 1634,
+      "y": 493,
+      "font_size": 18,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "checkbox-1",
+      "type": "rect",
+      "x": 1595,
+      "y": 526,
+      "width": 18,
+      "height": 18,
+      "fill": "#fff",
+      "stroke": "#8b9098",
+      "radius": 3,
+      "stroke_width": 1
+    },
+    {
+      "id": "checkbox-label-1",
+      "type": "text",
+      "text": "Video ohne Tonspur",
+      "x": 1634,
+      "y": 541,
+      "font_size": 18,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "checkbox-2",
+      "type": "rect",
+      "x": 1595,
+      "y": 574,
+      "width": 18,
+      "height": 18,
+      "fill": "#fff",
+      "stroke": "#8b9098",
+      "radius": 3,
+      "stroke_width": 1
+    },
+    {
+      "id": "checkbox-label-2",
+      "type": "text",
+      "text": "Audio herunterladen",
+      "x": 1634,
+      "y": 589,
+      "font_size": 18,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "checkbox-3",
+      "type": "rect",
+      "x": 1595,
+      "y": 623,
+      "width": 18,
+      "height": 18,
+      "fill": "#fff",
+      "stroke": "#8b9098",
+      "radius": 3,
+      "stroke_width": 1
+    },
+    {
+      "id": "checkbox-label-3",
+      "type": "text",
+      "text": "Transkript herunterladen (SRT + TXT)",
+      "x": 1634,
+      "y": 638,
+      "font_size": 18,
+      "fill": "#24272b",
+      "font_weight": 400
+    },
+    {
+      "id": "download-card",
+      "type": "rect",
+      "x": 1565,
+      "y": 678,
+      "width": 428,
+      "height": 258,
+      "fill": "#fff",
+      "stroke": "#2863b2",
+      "radius": 15,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "download-badge",
+      "type": "rect",
+      "x": 1584,
+      "y": 696,
+      "width": 39,
+      "height": 39,
+      "fill": "#2863b2",
+      "stroke": "#2863b2",
+      "radius": 21,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "download-number",
+      "type": "text",
+      "text": "02",
+      "x": 1592,
+      "y": 722,
+      "font_size": 17,
+      "fill": "#fff",
+      "font_weight": 700
+    },
+    {
+      "id": "download-title",
+      "type": "text",
+      "text": "Download",
+      "x": 1638,
+      "y": 723,
+      "font_size": 19,
+      "fill": "#202124",
+      "font_weight": 700
+    },
+    {
+      "id": "download-divider",
+      "type": "line",
+      "x": 1565,
+      "y": 755,
+      "width": 428,
+      "stroke": "#e2e5e9"
+    },
+    {
+      "id": "download-button",
+      "type": "rect",
+      "x": 1587,
+      "y": 771,
+      "width": 385,
+      "height": 43,
+      "fill": "#90aad1",
+      "stroke": "#90aad1",
+      "radius": 8,
+      "stroke_width": 1.5
+    },
+    {
+      "id": "download-button-label",
+      "type": "text",
+      "text": "Download starten",
+      "x": 1692,
+      "y": 800,
+      "font_size": 19,
+      "fill": "#fff",
+      "font_weight": 700
+    },
+    {
+      "id": "dependency-1",
+      "type": "text",
+      "text": "Install Python 3, yt-dlp, Node.js and",
+      "x": 1587,
+      "y": 866,
+      "font_size": 19,
+      "fill": "#66686d",
+      "font_weight": 400
+    },
+    {
+      "id": "dependency-2",
+      "type": "text",
+      "text": "FFmpeg in the PHP worker PATH.",
+      "x": 1587,
+      "y": 897,
+      "font_size": 19,
+      "fill": "#66686d",
+      "font_weight": 400
+    }
+  ]
+}
