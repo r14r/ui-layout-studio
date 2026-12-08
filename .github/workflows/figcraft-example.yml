@@ -27,12 +27,12 @@ jobs:
           echo "f94ac94d4415ed53d8807207d9cc4506162fec7dd57809c4a19904457f2af826  /tmp/figcraft.tar.gz" | sha256sum -c
           mkdir -p /tmp/figcraft
           tar -xzf /tmp/figcraft.tar.gz -C /tmp/figcraft
-          find /tmp/figcraft -name figcraft-cli -type f -print
+          find /tmp/figcraft -path "*/bin/figcraft-cli" -type f -print
       - name: Convert SVG to native FigCraft
         shell: bash
         run: |
           set -euo pipefail
-          CLI="$(find /tmp/figcraft -name figcraft-cli -type f | head -n 1)"
+          CLI="$(find /tmp/figcraft -path "*/bin/figcraft-cli" -type f | head -n 1)"
           test -n "$CLI"
           chmod +x "$CLI"
           "$CLI" convert examples/mediastudio/mediastudio-download.svg examples/mediastudio/mediastudio-download.figcraft
