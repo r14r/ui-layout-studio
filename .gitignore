@@ -10,3 +10,11 @@ docs/.bundle/
 vendor/
 docs/vendor/
 .release-*
+
+frontend/node_modules/
+frontend/.nuxt/
+frontend/.output/
+.venv/
+__pycache__/
+.pytest_cache/
+data/projects/

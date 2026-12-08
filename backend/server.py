@@ -14,6 +14,7 @@ class Handler(SimpleHTTPRequestHandler):
         super().__init__(*args, directory=str(FRONTEND), **kwargs)
 
     def do_GET(self):
+        if self.path == "/": self.path = "/legacy.html"
         if self.path.split("?", 1)[0] == "/example.json":
             raw = EXAMPLE.read_bytes()
             self.send_response(200)
